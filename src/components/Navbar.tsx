@@ -63,7 +63,7 @@ const Navbar = () => {
           </li>
           <li>
             <a
-              href="/Anurag_Kumar_Mishra_Resume.pdf"
+              href={`${import.meta.env.BASE_URL}Anurag_Kumar_Mishra_Resume.pdf`}
               target="_blank"
               rel="noreferrer"
               data-cursor="disable"
