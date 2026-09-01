@@ -78,7 +78,7 @@ const SocialIcons = () => {
       </div>
       <a
         className="resume-button"
-        href="/Anurag_Kumar_Mishra_Resume.pdf"
+        href={`${import.meta.env.BASE_URL}Anurag_Kumar_Mishra_Resume.pdf`}
         target="_blank"
         rel="noreferrer"
       >
